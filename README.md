@@ -80,7 +80,7 @@ Choose R1 = 1kΩ, Rf=10kΩ
   **MODEL GRAPH:**
   <img width="1600" height="1138" alt="image" src="https://github.com/user-attachments/assets/d09169dc-3b76-4fff-ae29-ec43323905f5" />
   **OUTPUT GRAPH:**
-  
+  <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/32738f8f-f687-4d95-a341-78cf3d669f96" />
   **TABULATION:**
  <img width="1600" height="906" alt="image" src="https://github.com/user-attachments/assets/fe7c8f66-9891-465a-b07f-160d2c1f7e81" />
 **MODEL CALCULATION:**
@@ -90,6 +90,8 @@ Choose R1 = 1kΩ, Rf=10kΩ
   <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/cd2826c2-7e88-4679-bf31-37e089b442f4" />
   **MODEL GRAPH:**
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/a20cd187-b89c-4434-85fc-0f92187c68e9" />
+ **OUTPUT GRAPH:**
+ <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/63c584b1-af22-414d-a872-f0fa0a7fea85" />
   **TABULATION:**
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/2d7e62d4-aad4-4f5c-a650-994cbdee3dd7" />
   **DIFFERENTIAL AMPLIFIER:**
@@ -97,6 +99,8 @@ Choose R1 = 1kΩ, Rf=10kΩ
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/b11c6f36-affe-449a-90cb-e862a407fc1a" />
   **MODEL GRAPH:**
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/6a6e487f-636e-4d6a-baa9-c64fce22be7e" />
+ **OUTPUT GRAPH:**
+ <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/727758c3-3479-4af6-8a96-2d6c5945a5b6" />
   **TABULATION:**
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/c10587d5-ce12-4ca5-bcd3-4e5161163fd9" />
 **LT-SPICE Tool:PROCEDURE:**
@@ -107,7 +111,6 @@ Choose R1 = 1kΩ, Rf=10kΩ
 •	Save the file by giving file name.
 •	Click on the run option ->click advanced open ->select Ac analysis->enter the amplitude time delay stop time value.
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
- 
   **LT SPICE**
   **CIRCUIT and Waveform**
   <img width="1536" height="472" alt="WhatsApp Image 2026-07-30 at 9 11 57 AM (2)" src="https://github.com/user-attachments/assets/8b9cc114-ead9-4e89-a9c5-3f1aeaa3f1d2" />
@@ -117,10 +120,3 @@ Choose R1 = 1kΩ, Rf=10kΩ
 <img width="1473" height="391" alt="WhatsApp Image 2026-07-30 at 9 11 57 AM" src="https://github.com/user-attachments/assets/abfb8df5-5c86-4f82-8c17-b9e85442c831" />
 **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
- 
-
-
-
-
-
-
