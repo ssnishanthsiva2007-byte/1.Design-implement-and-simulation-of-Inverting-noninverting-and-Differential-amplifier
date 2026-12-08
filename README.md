@@ -82,11 +82,10 @@ Choose R1 = 1kΩ, Rf=10kΩ
   **TABULATION:**
  <img width="1600" height="906" alt="image" src="https://github.com/user-attachments/assets/fe7c8f66-9891-465a-b07f-160d2c1f7e81" />
 **MODEL CALCULATION:**
-
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/4ea4cf29-4ebe-488e-9d60-fcabe0438f71" />
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
-
-
+  
   **MODEL GRAPH:**
 
 
